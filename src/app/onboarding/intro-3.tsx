@@ -14,7 +14,7 @@ export default function IntroThree() {
             <View style={styles.greenShape} />
 
             <Image
-            source={require("../../assets/intro-3.png")}
+            source={require("../../../assets/intro-3.png")}
             style={styles.illustration}
             resizeMode="contain"
             />

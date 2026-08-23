@@ -14,7 +14,7 @@ export default function IntroOne() {
             <View style={styles.greenShape} />
 
             <Image
-            source={require("../../assets/intro-1.png")}
+            source={require("../../../assets/intro-1.png")}
             style={styles.illustration}
             resizeMode="contain"
             />
